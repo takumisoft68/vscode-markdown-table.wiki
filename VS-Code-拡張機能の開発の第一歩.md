@@ -1,10 +1,13 @@
-# VS Code 拡張機能の開発の第一歩
+# やったこと
 
 <!-- TOC depthFrom:2 depthTo:3 -->
 
 - [1. 参考にしたサイト](#1-参考にしたサイト)
-- [2. やったこと](#2-やったこと)
-    - [2.1.Node.jsのインストール](#21nodejsのインストール)
+- [2. 準備](#2-準備)
+    - [2.1. Node.jsのインストール](#21-nodejsのインストール)
+    - [2.2. VS Code Extention Generator のインストール](#22-vs-code-extention-generator-のインストール)
+- [3. Hello World](#3-hello-world)
+- [4. エディタを操作するサンプル](#4-エディタを操作するサンプル)
 
 <!-- /TOC -->
 
