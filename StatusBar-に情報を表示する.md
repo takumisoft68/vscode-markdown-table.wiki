@@ -1,3 +1,5 @@
+## 使い方
+
 vscode.StatusBarItem を利用する。  
 変数に確保して、 .text, .tooltip を設定し、.show(), .hide()で状態を変える。
 
@@ -37,3 +39,14 @@ function updateStatusBarItem(statusBar :vscode.StatusBarItem) {
 ```
 
 参考 : https://vshaxe.github.io/vscode-extern/vscode/StatusBarItem.html
+
+
+## ステータスバーに表示できるアイコン
+
+.text にはアイコンを表示できる。  
+`The text to show for the entry. You can embed icons in the text by leveraging the syntax:
+
+My text $(icon-name) contains icons like $(icon-name) this one.`
+
+使用できるアイコンは以下を参照。  
+https://code.visualstudio.com/api/references/icons-in-labels
