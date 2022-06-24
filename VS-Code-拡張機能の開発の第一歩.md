@@ -58,6 +58,8 @@ https://code.visualstudio.com/api/get-started/your-first-extension
 ? Which package manager to use? npm
 ```
 
+1. 以下、最初に記載の参考ページどおり
+
 ---
 
 ## 4. エディタを操作するサンプル
