@@ -2,7 +2,7 @@
 
 ### 確認
 
-- コマンドプロンプトで `npm install -g vsce`
+- コマンドプロンプトで `npm install -g @vscode/vsce`
     - Warning が出ていないかよく確認する
 
 ### 対処
